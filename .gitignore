@@ -1,0 +1,7 @@
+data/
+checkpoints/
+results/
+*_last.pt
+__pycache__/
+*.pyc
+.DS_Store

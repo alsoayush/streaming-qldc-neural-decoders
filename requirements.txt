@@ -1,0 +1,7 @@
+stim>=1.13
+ldpc>=2.0
+numpy
+scipy
+matplotlib
+torch>=2.1
+relay-bp      # optional: Relay-BP baseline
